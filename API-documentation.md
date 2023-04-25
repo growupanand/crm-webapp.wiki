@@ -30,4 +30,10 @@ These APIs are related to customers.
 https://documenter.getpostman.com/view/17070325/2s93Y5RfzP
 
 
+### Insurance Company
+
+These APIs are related to insurance companies.
+
+https://documenter.getpostman.com/view/17070325/2s93Y6syrw
+
 
