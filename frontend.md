@@ -1,9 +1,2 @@
-.
-├── LICENSE
-├── Postman Collections
-├── README.md
-├── backend
-├── frontend
-└── shared
+# Folder Structure
 
-4 directories, 2 files
