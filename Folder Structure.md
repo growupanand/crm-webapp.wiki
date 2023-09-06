@@ -23,6 +23,7 @@
 │       ├── hooks
 │       ├── images
 │       ├── layouts
+│       │   ├── appLayout
 │       │   ├── authLayout
 │       │   └── components
 │       ├── stores
@@ -36,5 +37,5 @@
 └── shared
     └── types
 
-35 directories
+36 directories
 ```
