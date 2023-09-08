@@ -25,7 +25,8 @@
 │       ├── layouts
 │       │   ├── appLayout
 │       │   ├── authLayout
-│       │   └── components
+│       │   ├── components
+│       │   └── settingsLayout
 │       ├── stores
 │       ├── styles
 │       ├── types
@@ -33,9 +34,10 @@
 │       │   ├── apiClient
 │       │   └── storage
 │       └── views
+│           ├── settings
 │           └── token
 └── shared
     └── types
 
-36 directories
+38 directories
 ```
