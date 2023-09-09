@@ -27,6 +27,7 @@
 │       │   ├── authLayout
 │       │   ├── components
 │       │   └── settingsLayout
+│       ├── modals
 │       ├── stores
 │       ├── styles
 │       ├── types
@@ -39,5 +40,5 @@
 └── shared
     └── types
 
-38 directories
+39 directories
 ```
