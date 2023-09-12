@@ -32,10 +32,11 @@
 │       │   ├── apiClient
 │       │   └── storage
 │       └── views
+│           ├── organizationSettings
 │           ├── settings
 │           └── token
 └── shared
     └── types
 
-36 directories
+37 directories
 ```
