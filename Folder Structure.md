@@ -15,6 +15,8 @@
 │   └── views
 │       └── templates
 │           └── mail
+├── diagrams
+│   └── organizationInvitation
 ├── frontend
 │   └── src
 │       ├── bootstrap
@@ -38,5 +40,5 @@
 └── shared
     └── types
 
-37 directories
+39 directories
 ```
