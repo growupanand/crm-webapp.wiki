@@ -34,11 +34,12 @@
 │       │   ├── apiClient
 │       │   └── storage
 │       └── views
+│           ├── customers
 │           ├── organizationSettings
 │           ├── settings
 │           └── token
 └── shared
     └── types
 
-39 directories
+40 directories
 ```
