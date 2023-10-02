@@ -35,11 +35,12 @@
 │       │   └── storage
 │       └── views
 │           ├── customers
+│           │   └── components
 │           ├── organizationSettings
 │           ├── settings
 │           └── token
 └── shared
     └── types
 
-40 directories
+41 directories
 ```
